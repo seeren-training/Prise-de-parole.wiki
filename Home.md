@@ -16,7 +16,6 @@ ___
 * [Préparer sa prise de parole](https://github.com/seeren-training/Prise-de-parole/wiki/03)
 * [Exercices](https://github.com/seeren-training/Prise-de-parole/wiki/03)
 * [Captiver son auditoire et l'associer](https://github.com/seeren-training/Prise-de-parole/wiki/03)
-* [La communication d'un point de vue cérébral](https://github.com/seeren-training/Prise-de-parole/wiki/03)
 
 ___
 
